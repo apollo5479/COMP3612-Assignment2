@@ -11,10 +11,14 @@ Made by:
 
 Technologies used:
 - Tailwind
-- ChatGPT (Getting relevant Tailwind CSS classes)
-- Claude Code (Getting relevant Tailwind CSS classes)
+- HTML
+- JavaScript
+- Visual Studio Code
 - Visual Studio Code
 - GitHub
+- ChatGPT (Getting relevant Tailwind CSS classes)
+- Claude (Getting relevant Tailwind CSS classes)
+
 
 Link to Live Site:
 - https://apollo5479.github.io/COMP3612-Assignment2/
