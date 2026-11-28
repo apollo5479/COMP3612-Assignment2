@@ -18,6 +18,9 @@ Technologies used:
 - ChatGPT (Getting relevant Tailwind CSS classes)
 - Claude (Getting relevant Tailwind CSS classes)
 
-
 Link to Live Site:
 - https://apollo5479.github.io/COMP3612-Assignment2/
+
+Note:
+- This was made under the assumption that only Desktop view matters
+- The Marking Guide didn't state that we needed to accommodate different devices' varying widths and heights.
