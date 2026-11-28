@@ -167,9 +167,9 @@ function buildItemCell(item) {
     thumbnail.src = item.thumbnail;
     thumbnail.alt = item.title;
     thumbnail.classList.add("w-16", "h-16", "object-contain", "bg-gray-100", "rounded");
-    cell.appendChild(thumbnail);
+    div.appendChild(thumbnail);
 
-    const title = addTextElement(cell, "span", item.title);
+    const title = addTextElement(div, "span", item.title);
     title.classList.add("font-medium");
 
     cell.appendChild(div);

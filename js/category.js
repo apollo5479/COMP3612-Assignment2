@@ -98,10 +98,6 @@ export function handleCategoryInit(products) {
     const categories = getCategories(products);
     displayCategoryHero();
 
-    /*while (categories.length % 4 !== 0) {
-        categories.push(null);
-    } // add on to this, but works for now
-    */
     categories.push(null);
 
     for (let category of categories) {
