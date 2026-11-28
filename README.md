@@ -17,4 +17,4 @@ Technologies used:
 - GitHub
 
 Link to Live Site:
-- 
+- https://apollo5479.github.io/COMP3612-Assignment2/
