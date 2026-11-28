@@ -14,7 +14,6 @@ Technologies used:
 - HTML
 - JavaScript
 - Visual Studio Code
-- Visual Studio Code
 - GitHub
 - ChatGPT (Getting relevant Tailwind CSS classes)
 - Claude (Getting relevant Tailwind CSS classes)
